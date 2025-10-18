@@ -1,1 +1,3 @@
 this text file is created to check the git add command.
+to check the file modification and git restore --staged command.
+
